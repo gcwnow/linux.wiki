@@ -1,6 +1,6 @@
 ## Building the kernel
 
-First install the GCW Zero toolchain, which you can find on the [development page](http://www.gcw-zero.com/develop) of the GCW Zero web site, including installation instructions.
+First install the GCW Zero toolchain, which you can find on the [development page](http://www.gcw-zero.com/develop) of the GCW Zero web site, including installation instructions and add the toolchain to your `$PATH`.
 
 Then issue the following commands:
 
@@ -38,7 +38,7 @@ Create a kernel partition:
     cp <working kernel image> vmlinuz.bin
     ./create_kernel_image.sh
 
-Finally, put your device in USB boot mode by pressing SELECT on power-up or reset and run the tool:
+Finally, put your device in USB boot mode by holding SELECT on power-up or reset and run the tool:
 
     cd ingenic-boot
     ./ingenic-boot --kernel=../imager/images/kernel.bin
