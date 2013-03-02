@@ -5,6 +5,8 @@ First install the GCW Zero toolchain, which you can find on the [development pag
 Then issue the following commands:
 
     git clone git@github.com:gcwnow/linux.git
+    (Or git clone git://github.com/gcwnow/linux.git if you are not registered on github)
+
     cd linux
     make ARCH=mips gcw0_defconfig
     make ARCH=mips vmlinuz.bin -j4
