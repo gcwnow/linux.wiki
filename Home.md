@@ -36,12 +36,12 @@ Create a kernel partition:
     git clone git://github.com/gcwnow/imager.git
     cd imager
     cp <working kernel image> vmlinuz.bin
-    ./create_kernel_image.sh
+    ./create_system_image.sh
 
 Finally, put your device in USB boot mode by holding SELECT on power-up or reset and run the tool:
 
     cd ingenic-boot
-    ./ingenic-boot --kernel=../imager/images/kernel.bin
+    ./ingenic-boot --system=../imager/images/system.bin
 
 After the new kernel partition is written, the Zero will boot and load the kernel that was just written.
 
