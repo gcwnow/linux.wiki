@@ -17,7 +17,7 @@ Use a different `-j<N>` depending on the system you're building on; something ne
 
 You can copy the kernel to the internal SD card of the Zero using FTP, SFTP or SCP. I recommend SCP since it is just one line on the command prompt. It does require setting up SSH keypair authentication though.
 
-    scp vmlinuz.bin 10.1.1.2:/media/mmcblk0p1
+    scp vmlinuz.bin 10.1.1.2:/media/system
 
 Reboot the Zero to activate the new kernel. Don't use the reset button: part of the kernel may not have been flushed from the write cache yet.
 
