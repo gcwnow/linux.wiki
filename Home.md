@@ -13,6 +13,12 @@ Use a different `-j<N>` depending on the system you're building on; something ne
 
 ## Installing the kernel
 
+First make OpenDingux mount the system partition by creating an empty configuration file named `mount_system`:
+
+    touch /etc/local/mount_system
+
+Now reboot and the system partition will be mounted at `/media/system`.
+
 You can copy the kernel to the internal SD card of the Zero using FTP, SFTP or SCP. I recommend SCP since it is just one line on the command prompt. It does require setting up SSH keypair authentication though.
 
     scp vmlinuz.bin 10.1.1.2:/media/system
