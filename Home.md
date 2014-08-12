@@ -11,6 +11,13 @@ Then issue the following commands:
 
 Use a different `-j<N>` depending on the system you're building on; something near the number of cores you have is typically good.
 
+To build loadable driver modules:
+
+    make ARCH=mips modules -j4
+    ./create_modules_fs.sh
+
+Loadable modules are used for the WiFi driver, but can also be useful for testing new drivers without rebooting all the time.
+
 ## Installing the kernel
 
 Add the following script to your Zero as `/etc/local/init.d/S99mount-system.sh`:
@@ -29,6 +36,7 @@ Log in with SSH or telnet and check whether you have a backup kernel: in `/media
 You can copy the kernel to the internal SD card of the Zero using FTP, SFTP or SCP. I recommend SCP since it is just one line on the command prompt. It does require setting up SSH keypair authentication though.
 
     scp vmlinuz.bin 10.1.1.2:/media/system
+    scp modules.squashfs 10.1.1.2:/media/system
 
 Reboot the Zero to activate the new kernel. Don't use the reset button: part of the kernel may not have been flushed from the write cache yet.
 
