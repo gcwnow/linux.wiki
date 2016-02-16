@@ -60,7 +60,8 @@
 * Either fix it, or drop it.
 
 ## galcore
-* Use it as a platform driver.
+* Use it as a platform driver.  
+  This would allow passing an actual struct device to dma_sync_single_for_device() instead of NULL (which breaks DMA_API_DEBUG).
 * Remove ingenic-specific hacks.
 * Get the clock from device tree.
 
