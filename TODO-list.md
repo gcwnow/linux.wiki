@@ -7,7 +7,7 @@ Clocks driver:
 * Add pll0_half?
 
 TCU clocks driver:
-* Using clocks for timers is OK; using clocks for timers is not.
+* Using clocks for timers is OK; using clocks for counters is not.
 	 We don't want the parentness here, the two can be enabled/disabled
 	 independently, otherwise some drivers (PWM) will have problems.
 
