@@ -42,6 +42,7 @@
 
 ## ADC
 * The driver configures the frequency of the "adc" clock itself. Maybe we should use a custom clock there.
+* Can we merge our changes into jz4740-adc instead of having a separate driver?
 
 ## musb
 * Use an external PHY.
