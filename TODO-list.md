@@ -24,6 +24,10 @@ RTC:
 pinctrl:
 * Figure out suspend/resume. It is the only driver that prevents a working suspend/resume.
 * Impossible to configure the bias setting of pins configured for GPIO.
+* In jz4780_pinctrl_parse_dt_pincfg(), maybe it would be easier to just parse all the configs as-is and check for supported / not supported when applying them. If a non-supported config argument occurs when parsing the device tree, it would be good to warn and continue instead of abort.
+* In jz4780_pinconf_set(), if an unsupported config is encountered, it returns ENOTSUPP immediately. I think it would be better to either reject all configs and make no changes if an unsupported config is found, or apply all supported configs and return -ENOTSUPP if there was one or more unsupported config.  
+  There is no documentation that states what the correct behavior is and different drivers do different things :(  
+  The situation I (mth) encountered is that a supported config followed by an unsupported one was applied, while if I changed the order the supported config was not applied, which was very confusing.
 
 serial:
 * Early console setup does not work.
