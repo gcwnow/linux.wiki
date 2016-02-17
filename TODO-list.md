@@ -51,6 +51,7 @@
 
 ## rumble
 * Switch from using pwm-haptic to using pwm-regulator + regulator-haptic.
+* SDL2 input tester rumbles on startup (probably PWM issue).
 
 ## g-sensor
 * Find why sometimes it doesn't probe.
@@ -68,6 +69,14 @@
 ## USB/DC charger
 * Probe from devicetree, if possible.
   (before, it was not possible to have two chargers connected to the same battery, but maybe this changed)
+
+## MMC
+* Nebuleon sometimes got read errors on external SD slot with known good card, other times it worked fine.
+
+## WiFi
+* Mainline driver rtl8192cu hangs when disconnecting or rebooting. Strangely, rmmod works fine.
+* Mainline driver rtl8xxxu fails to start firmware, but might work if we update firmware image in the rootfs: there is new firmware and its commit mentions the new driver.
+* We can probably fall back on the non-mainline driver, but that code is a mess, so if mainline works that would be preferred.
 
 ## Board
 * Probe everything from devicetree, except from linkdev and the LCD panel driver.
