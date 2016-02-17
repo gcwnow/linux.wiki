@@ -37,7 +37,7 @@
 * Use device_property_read_u32 instead of of_property_read_u32.
 
 ## gcw0 sound card
-* Remove hardcoded GPIO numbers; obtain them from device tree.
+* ~~Remove hardcoded GPIO numbers; obtain them from device tree.~~
 * Try to find why Timidity sometimes crashes ALSA since we moved to the upstream I2S code.
 
 ## ADC
