@@ -45,8 +45,8 @@
 * Can we merge our changes into jz4740-adc instead of having a separate driver?
 
 ## musb
-* Use an external PHY.
-* Remove all dependency on CPM header.
+* ~~Use an external PHY.~~
+* ~~Remove all dependency on CPM header.~~
 * Read the board data from device tree.
 
 ## rumble
