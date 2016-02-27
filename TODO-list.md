@@ -15,11 +15,11 @@
 * Driver broken again when switching to use TCU clocks
 
 ## clocksource
-* Uses clk_prepare_enable / clk_disable_unprepare in an interrupt context,
-  which is dangerous. It should not prepare/unprepare in interrupt handlers.
+* ~~Uses clk_prepare_enable / clk_disable_unprepare in an interrupt context,
+  which is dangerous. It should not prepare/unprepare in interrupt handlers.~~
 
 ## RTC
-* Use device_property_read_u32 instead of of_property_read_u32
+* ~~Use device_property_read_u32 instead of of_property_read_u32~~
 
 ## pinctrl
 * Figure out suspend/resume. It is the only driver that prevents a working suspend/resume.
@@ -34,7 +34,7 @@
   When commenting the full content of ingenic_early_console_setup to keep UBIBoot's configuration, the early console works.
 
 ## sound codec
-* Use device_property_read_u32 instead of of_property_read_u32.
+* ~~Use device_property_read_u32 instead of of_property_read_u32.~~
 
 ## gcw0 sound card
 * ~~Remove hardcoded GPIO numbers; obtain them from device tree.~~
@@ -58,7 +58,7 @@
 
 ## VPU
 * Convert to device tree.
-* Either fix it, or drop it.
+* ~~Either fix it, or drop it.~~
 
 ## galcore
 * Use it as a platform driver.  
@@ -79,6 +79,6 @@
 * We can probably fall back on the non-mainline driver, but that code is a mess, so if mainline works that would be preferred.
 
 ## Board
-* Probe everything from devicetree, except from linkdev and the LCD panel driver.
+* ~~Probe everything from devicetree, except from linkdev and the LCD panel driver.~~
 * Drop all jz4770 specific includes.
 * Merge with the jz4740 tree.
