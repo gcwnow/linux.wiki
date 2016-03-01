@@ -20,6 +20,7 @@
 
 ## RTC
 * ~~Use device_property_read_u32 instead of of_property_read_u32~~
+* Set the rate at which the RTC counts: if it is off, even by a huge factor, the kernel doesn't correct it at the moment.
 
 ## pinctrl
 * Figure out suspend/resume. It is the only driver that prevents a working suspend/resume.
