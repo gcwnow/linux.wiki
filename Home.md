@@ -45,8 +45,8 @@ Build [mininit](https://github.com/OpenDingux/mininit) and copy the `mininit-sys
 
 Then create empty directories named `dev` and `root` on the system partition, these will be used by mininit as mount points.
 
-  mkdir /media/system/dev
-  mkdir /media/system/root
+    mkdir /media/system/dev
+    mkdir /media/system/root
 
 ## Installing the kernel
 
