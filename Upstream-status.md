@@ -19,6 +19,7 @@
 | ADC driver | Yes | Different driver upstream | Work needed to adapt to the upstream driver |
 | Battery driver | Yes | TODO |
 | Joystick driver | Yes | TODO |
+| G-sensor | Yes | Not upstreamable | Must rewrite the driver to use IIO + IIO to input gateway |
 | I2C driver | No driver (uses GPIO) | upstream | A dedicated driver would be better, TODO |
 | SPI driver | No driver (uses GPIO) | upstream | A dedicated driver would be better, TODO |
 | Power controller | Yes | mostly upstream | Patches pending |
