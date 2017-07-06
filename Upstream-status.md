@@ -17,6 +17,8 @@
 | Audio driver | No (switch to upstream driver) | upstream |
 | Audio codec driver | Yes | Not ready |
 | ADC driver | Yes | Different driver upstream | Work needed to adapt to the upstream driver |
+| Battery driver | Yes | TODO |
+| Joystick driver | Yes | TODO |
 | I2C driver | No driver (uses GPIO) | upstream | A dedicated driver would be better, TODO |
 | SPI driver | No driver (uses GPIO) | upstream | A dedicated driver would be better, TODO |
 | Power controller | Yes | mostly upstream | Patches pending |
@@ -24,11 +26,14 @@
 | Video driver | Yes | Not upstreamable |
 | LCD panel driver | Yes | Not upstreamable |
 | Backlight control | No driver (uses GPIO) | upstream |
+| TV encoder | | | Not working |
+| HDMI output | | | Not working |
+| FM Radio | Yes | TODO |
 | Rumble | No (switch to upstream driver) | upstream |
 | USB internal bus | Yes | upstream |
-| USB On-The-Go | Yes | Not ready |
+| USB On-The-Go | Yes | | Working with issues
 | Wi-Fi driver | Yes | | Different drivers upstream, to be tested
-| VPU driver | | Not ready | Not working
-| Video decoder driver | | Not ready | Not working
+| VPU driver | | | Not working
+| Video decoder driver | | | Not working
 | JZ4770 platform support | No (switch to devicetree) | 4.13 | |
 | Basic GCW Zero support | No (switch to devicetree) | 4.13 | |
