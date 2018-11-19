@@ -2,19 +2,18 @@
 | - | - | - | - |
 | IRQ controller | No (new driver) | Incomplete | Waiting for other cleanups |
 | CGU Clocks | Yes | Yes |
-| TCU IRQ controller | No (new driver) | Planned for 4.19 |
-| TCU Clocks | No (new driver) | Planned for 4.19 |
-| TCU Timers | No (new driver) | Planned for 4.19 |
-| OS Timer | Yes | Planned for 4.19 |
-| PWM driver | Yes | Incomplete | Improvements planned for 4.19 |
-| Watchdog driver | Yes | Incomplete | Improvements planned for 4.19 |
+| TCU IRQ controller | No (new driver) | Planned for 4.21 |
+| TCU Clocks | No (new driver) | Planned for 4.21 |
+| TCU Timers | No (new driver) | Planned for 4.21 |
+| OS Timer | Yes | Planned for 4.21 |
+| PWM driver | Yes | Incomplete | Improvements planned for 4.21 |
+| Watchdog driver | Yes | Incomplete | Improvements planned for 4.21 |
 | RTC driver | Yes | Yes |
-| Pinctrl driver | No (new driver) | Yes |
-| GPIO driver | No (new driver) | Yes |
+| Pinctrl/GPIO driver | No (new driver) | Yes |
 | UART driver | Yes | Yes |
-| MMC driver | No (switch to upstream driver) | Incomplete | Planned for 4.19 |
-| DMA driver | No (switch to upstream driver) | No | Planned for 4.19 |
-| Audio I2S driver | No (switch to upstream driver) | No |
+| MMC driver | No (switch to upstream driver) | Incomplete | Planned for 4.21 |
+| DMA driver | No (switch to upstream driver) | Yes |
+| Audio I2S driver | No (switch to upstream driver) | Yes |
 | Audio codec driver | Yes | No |
 | Audio board driver | Yes | No |
 | ADC driver | No (switch to upstream driver) | No |
